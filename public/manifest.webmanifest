@@ -1,0 +1,32 @@
+{
+  "name": "BUMETIKA v2 — Misi Numerasi Lingkungan Hidup",
+  "short_name": "BUMETIKA",
+  "description": "Aplikasi eksplorasi matematika kontekstual lingkungan hidup dengan 9 bab misi utuh.",
+  "start_url": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#062017",
+  "theme_color": "#0f392b",
+  "lang": "id",
+  "categories": ["education", "games"],
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "192x192 512x512",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Misi Aktif",
+      "url": "./#misi",
+      "description": "Lanjutkan misi BUMETIKA"
+    },
+    {
+      "name": "Detektif Sampah",
+      "url": "./#bab8",
+      "description": "Langsung ke Misi Flagship Detektif Sampah"
+    }
+  ]
+}
