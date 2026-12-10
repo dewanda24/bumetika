@@ -1,32 +1,45 @@
-# React + TypeScript + Vite
+# BUMETIKA
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+**BUMETIKA** (*Pembelajaran Matematika Kontekstual Berbasis Aksi Lingkungan Hidup*) adalah aplikasi pembelajaran interaktif untuk siswa Sekolah Dasar yang dibangun dengan **React**, **TypeScript**, **Vite**, dan **Capacitor Android** (`id.bumetika.app`).
 
-Currently, two official plugins are available:
+## Fitur Utama
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- **Beranda & Misi Kontekstual:** Eksplorasi bab dan misi pembelajaran matematika yang dikaitkan dengan aksi pelestarian lingkungan hidup.
+- **Pelacakan Progres & Pencapaian:** Penyimpanan progres siswa secara lokal (*local storage*), lencana pencapaian (*achievements*), dan pemantauan perkembangan.
+- **Mode Guru:** Tampilan khusus bagi guru untuk mendampingi aktivitas pembelajaran.
+- **Build Android Native:** Terintegrasi dengan Capacitor Android beserta alur GitHub Actions untuk pembangunan APK.
 
-## React Compiler
+## Tech Stack
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- **Frontend:** React + TypeScript + Vite
+- **Mobile Wrapper:** Capacitor (Android)
+- **Ikon & Tooling:** Lucide React, Oxlint
 
-## Expanding the Oxlint configuration
+## Memulai Secara Lokal
 
-If you are developing a production application, we recommend enabling type-aware lint rules by installing `oxlint-tsgolint` and editing `.oxlintrc.json`:
+### Versi Web
 
-```json
-{
-  "$schema": "./node_modules/oxlint/configuration_schema.json",
-  "plugins": ["react", "typescript", "oxc"],
-  "options": {
-    "typeAware": true
-  },
-  "rules": {
-    "react/rules-of-hooks": "error",
-    "react/only-export-components": ["warn", { "allowConstantExport": true }]
-  }
-}
+```bash
+npm install
+npm run dev
 ```
 
-See the [Oxlint rules documentation](https://oxc.rs/docs/guide/usage/linter/rules) for the full list of rules and categories.
+### Build & Sinkronisasi Android (Capacitor)
+
+Prasyarat: Android Studio & JDK 21.
+
+```bash
+npm run cap:sync   # build web & sinkronkan ke proyek Android
+npm run cap:open   # buka proyek di Android Studio
+```
+
+## Skrip Tersedia
+
+| Perintah | Deskripsi |
+| :--- | :--- |
+| `npm run dev` | Menjalankan server pengembangan Vite |
+| `npm run build` | Kompilasi TypeScript dan build produksi Vite |
+| `npm run preview` | Pratinjau hasil build produksi |
+| `npm run lint` | Pemeriksaan kode menggunakan Oxlint |
+| `npm run cap:sync` | Build aplikasi web dan sinkronisasi ke proyek Android |
+| `npm run cap:open` | Membuka proyek Android di Android Studio |
